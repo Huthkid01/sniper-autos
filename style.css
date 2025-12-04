@@ -1,0 +1,67 @@
+/* RESET */
+* {margin:0; padding:0; box-sizing:border-box;}
+body {font-family:"Arial", sans-serif; background:#111; color:#eee;}
+
+/* NAVBAR */
+.navbar {
+  display:flex; justify-content:space-between; align-items:center;
+  padding:15px 20px; background:#000; position:sticky; top:0; z-index:1000;
+}
+.navbar h2 {color:#f5c518;}
+.nav-links a {
+  color:#eee; margin-left:20px; text-decoration:none; font-weight:bold;
+}
+.nav-links a:hover {color:#f5c518;}
+
+/* HERO */
+.hero {
+  text-align:center; padding:120px 20px;
+  background: url('images/cars.png') center/cover no-repeat;
+  color:white;
+}
+.hero h1 {font-size:36px; margin-bottom:15px; text-shadow:2px 2px 5px #000;}
+.hero p {margin-bottom:20px; text-shadow:1px 1px 4px #000;}
+.btn {background:#f5c518; color:#000; padding:12px 25px; border-radius:5px; text-decoration:none; font-weight:bold;}
+.btn:hover {background:#e0b600;}
+
+/* ABOUT */
+.about {padding:50px 20px; max-width:800px; margin:auto; text-align:center;}
+
+/* CARS */
+.cars {padding:50px 20px; text-align:center;}
+.car-grid {display:grid; grid-template-columns:repeat(auto-fit,minmax(260px,1fr)); gap:25px; margin-top:30px;}
+.car-card {background:#1a1a1a; border-radius:8px; overflow:hidden; box-shadow:0 3px 8px rgba(0,0,0,0.5);}
+.car-card img {width:100%;}
+.car-info {padding:15px;}
+.car-info h3 {margin-bottom:8px; color:#f5c518;}
+.price {font-weight:bold; color:#00ff88;}
+
+/* BOOKING FORM */
+.booking {padding:50px 20px; max-width:500px; margin:auto; text-align:center;}
+form {display:grid; gap:15px;}
+input, button {
+  padding:12px; border-radius:6px; border:none; outline:none;
+}
+input {background:#222; color:#eee;}
+button {background:#f5c518; color:#000; cursor:pointer; font-weight:bold;}
+button:hover {background:#e0b600;}
+
+/* FAQ */
+.faq {padding:50px 20px; max-width:800px; margin:auto;}
+.faq-item {margin-bottom:20px;}
+.faq-item h3 {color:#f5c518; margin-bottom:5px;}
+
+/* CONTACT */
+.contact {padding:50px 20px; text-align:center;}
+.contact p {margin-bottom:20px;}
+.whatsapp {background:#25d366; color:#fff; padding:12px 30px; border-radius:5px; text-decoration:none;}
+.whatsapp:hover {background:#1ebe57;}
+
+/* FOOTER */
+footer {text-align:center; padding:15px; background:#000; color:#eee;}
+
+/* RESPONSIVE */
+@media(max-width:480px){
+  .hero {padding:80px 20px;}
+  .nav-links a {margin-left:10px;}
+}
