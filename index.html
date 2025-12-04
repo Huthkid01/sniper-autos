@@ -14,6 +14,7 @@
   <div class="nav-links">
     <a href="#about">About</a>
     <a href="#cars">Cars</a>
+    <a href="#pricing">Pricing</a>
     <a href="#booking">Book</a>
     <a href="#faq">FAQ</a>
     <a href="#contact">Contact</a>
@@ -39,6 +40,25 @@
   <div id="carContainer" class="car-grid"></div>
 </section>
 
+<!-- PRICING -->
+<section id="pricing" class="pricing">
+  <h2>Pricing</h2>
+  <div class="pricing-grid">
+    <div class="pricing-card">
+      <h3>Sedan</h3>
+      <p>₦30,000 – ₦45,000 / day</p>
+    </div>
+    <div class="pricing-card">
+      <h3>SUV</h3>
+      <p>₦50,000 – ₦65,000 / day</p>
+    </div>
+    <div class="pricing-card">
+      <h3>Luxury</h3>
+      <p>₦70,000 – ₦90,000 / day</p>
+    </div>
+  </div>
+</section>
+
 <!-- BOOKING FORM -->
 <section id="booking" class="booking">
   <h2>Book a Car</h2>
@@ -46,8 +66,27 @@
     <input type="text" placeholder="Full Name" required>
     <input type="tel" placeholder="Phone Number" required>
     <input type="email" placeholder="Email Address" required>
-    <input type="date" required>
-    <input type="date" required>
+
+    <!-- Car Type Selection -->
+    <div class="car-type">
+      <label for="carType">Select Car:</label>
+      <select id="carType" required>
+        <option value="">-- Choose a car --</option>
+      </select>
+    </div>
+
+    <!-- Date Range -->
+    <div class="date-range">
+      <div class="date-field">
+        <label for="fromDate">From:</label>
+        <input type="date" id="fromDate" required>
+      </div>
+      <div class="date-field">
+        <label for="toDate">To:</label>
+        <input type="date" id="toDate" required>
+      </div>
+    </div>
+
     <button type="submit">Submit Booking</button>
   </form>
 </section>
